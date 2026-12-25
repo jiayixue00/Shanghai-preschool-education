@@ -18,7 +18,7 @@ The workbook contains data for the city and its 16 administrative districts. The
 
 ## Project files
 
-- `article.pdf`: research paper.
+- `paper.pdf`: research paper.
 - `analysis.ipynb`: Python notebook with the analysis and visualizations.
 - `data.xlsx`: source dataset in Excel format.
 - `requirements.txt`: Python library dependencies.
